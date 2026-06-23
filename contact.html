@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title id="page-title" data-i18n="page_title_contact">Contacto - Ferretería Cristal</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- FUENTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- ESTILO PARA EL SELECTOR DE IDIOMAS -->
+    <style>
+        .lang-selector {
+            background: transparent; border: 1px solid #ccc; color: inherit;
+            padding: 5px; border-radius: 5px; cursor: pointer; margin-left: 15px;
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo" data-i18n="nav_logo">
+            Ferretería Cristal
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú">
+
+            ☰
+
+        </button>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html" data-i18n="nav_home">Inicio</a>
+            </li>
+
+            <li>
+                <a href="about.html" data-i18n="nav_about">Nosotros</a>
+            </li>
+
+            <li>
+                <a href="catalog.html" data-i18n="nav_catalog">Catálogo</a>
+            </li>
+
+            <li>
+                <a href="contact.html" data-i18n="nav_contact">Contacto</a>
+            </li>
+
+        </ul>
+
+        <!-- SELECTOR DE IDIOMAS -->
+  <div class="language-picker">
+    <button id="lang-btn" class="lang-btn">🌐 ES</button>
+    <div class="lang-options" id="lang-options">
+        <button onclick="changeLanguage('es')">Español</button>
+        <button onclick="changeLanguage('en')">English</button>
+    </div>
+
+</header>
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="page-header">
+
+    <h1 data-i18n="contact_header_title">
+        Contáctanos
+    </h1>
+
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section class="contact-container">
+
+    <!-- ===== INFORMACIÓN ===== -->
+
+    <div class="contact-card reveal">
+
+        <h2 data-i18n="contact_info_title">
+            Información de Contacto
+        </h2>
+
+        <p data-i18n="contact_info_address">
+            <strong>📍 Dirección:</strong>
+            Santo Tomás, El Salvador
+        </p>
+
+        <br>
+
+        <p data-i18n="contact_info_phone">
+            <strong>📞 Teléfono:</strong>
+            +503 7448-0437
+        </p>
+
+        <br>
+
+        <p data-i18n="contact_info_email">
+            <strong>📧 Correo:</strong>
+            contacto@ferreteriacristal.com
+        </p>
+
+        <br>
+
+        <p data-i18n="contact_info_hours">
+            <strong>🕒 Horarios:</strong>
+            Lunes a Viernes de 8:00 AM a 6:00 PM y Sábado de 8:00 AM a 2:00 PM
+        </p>
+
+    </div>
+
+    <!-- ===== REDES SOCIALES ===== -->
+
+    <div class="contact-card reveal">
+
+        <h2 data-i18n="contact_socials_title">
+            Redes Sociales
+        </h2>
+
+        <div class="social-links">
+
+            <a href="#">
+                🌐 Facebook
+            </a>
+
+            <a href="#">
+                📸 Instagram
+            </a>
+
+            <a href="#">
+                💬 WhatsApp
+            </a>
+
+            <a href="#">
+                🎵 TikTok
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- ===== FORMULARIO ===== -->
+
+    <div class="contact-card reveal">
+
+        <h2 data-i18n="contact_form_title">
+            Envíanos un Mensaje
+        </h2>
+
+        <form class="contact-form" id="contactForm">
+
+            <div class="input-group">
+
+                <label class="sr-only" for="contactName">Tu nombre</label>
+                <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    placeholder="Tu nombre"
+                    autocomplete="name"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label class="sr-only" for="contactEmail">Tu correo electrónico</label>
+                <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    placeholder="Tu correo electrónico"
+                    autocomplete="email"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label class="sr-only" for="contactSubject">Asunto</label>
+                <input
+                    type="text"
+                    id="contactSubject"
+                    name="subject"
+                    placeholder="Asunto">
+
+            </div>
+
+            <div class="input-group">
+
+                <label class="sr-only" for="contactMessage">Mensaje</label>
+                <textarea
+                    id="contactMessage"
+                    name="message"
+                    rows="6"
+                    placeholder="Escribe tu mensaje..."
+                    required></textarea>
+
+            </div>
+
+            <button type="submit" data-i18n="contact_form_btn">
+
+                🚀 Enviar Mensaje
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- ===== MAPA ===== -->
+
+    <div class="map-container reveal">
+
+        <iframe
+            src="https://www.google.com/maps?q=Santo+Tomas+El+Salvador&output=embed"
+            title="Mapa de ubicación de Ferretería Cristal"
+            width="100%"
+            height="350"
+            style="border:0; border-radius:20px;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- EMPRESA -->
+
+        <div class="footer-section">
+
+            <h2 data-i18n="footer_about_title">
+                Ferretería Cristal
+            </h2>
+
+            <p data-i18n="footer_about_desc">
+
+                Ferretería moderna especializada
+                en herramientas industriales,
+                maquinaria y materiales de construcción.
+
+            </p>
+
+        </div>
+
+        <!-- CONTACTO -->
+
+        <div class="footer-section">
+
+            <h3 data-i18n="footer_contact_title">
+                Contacto
+            </h3>
+
+            <p>
+                📍 Santo Tomás, El Salvador
+            </p>
+
+            <p>
+                📞 +503 7777-8888
+            </p>
+
+            <p>
+                ✉ contacto@ferreteriacristal.com
+            </p>
+
+        </div>
+
+        <!-- HORARIOS -->
+
+        <div class="footer-section">
+
+            <h3 data-i18n="footer_hours_title">
+                Horarios
+            </h3>
+
+            <p data-i18n="footer_hours_weekdays">
+                Lunes - Viernes
+            </p>
+
+            <p>
+                8:00 AM - 6:00 PM
+            </p>
+
+            <p data-i18n="footer_hours_saturday">
+                Sábado
+            </p>
+
+            <p>
+                8:00 AM - 2:00 PM
+            </p>
+
+        </div>
+
+        <!-- REDES -->
+
+        <div class="footer-section">
+
+            <h3 data-i18n="footer_socials_title">
+                Redes Sociales
+            </h3>
+
+            <div class="footer-socials">
+
+                <a href="#">
+                    Facebook
+                </a>
+
+                <a href="#">
+                    Instagram
+                </a>
+
+                <a href="#">
+                    WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p data-i18n="footer_bottom">
+
+            © 2026 Ferretería Cristal.
+            Todos los derechos reservados.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ================= WHATSAPP FLOAT ================= -->
+
+<a
+
+    href="https://wa.me/50374480437?text=Hola,%20me%20gustaría%20cotizar%20productos."
+
+    class="whatsapp-float"
+
+    target="_blank"
+    rel="noopener noreferrer">
+
+    💬
+
+</a>
+
+<!-- SCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

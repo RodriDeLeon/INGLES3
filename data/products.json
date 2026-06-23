@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1,
+    "name": "Taladro Industrial",
+    "price": 120,
+    "category": "Herramientas",
+    "image": "assets/taladro industrial.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 2,
+    "name": "Martillo Profesional",
+    "price": 25,
+    "category": "Herramientas",
+    "image": "assets/martillo profesional.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 3,
+    "name": "Caja de Herramientas",
+    "price": 80,
+    "category": "Accesorios",
+    "image": "assets/caja de herramientas.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 4,
+    "name": "Sierra Eléctrica",
+    "price": 230,
+    "category": "Maquinaria",
+    "image": "assets/sierra electrica.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 5,
+    "name": "Taladro Percutor",
+    "price": 150,
+    "category": "Herramientas",
+    "image": "assets/taladro percutor.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 6,
+    "name": "Sierra de Cinta",
+    "price": 300,
+    "category": "Maquinaria",
+    "image": "assets/sierra de cinta.jpg",
+    "whatsapp": "50377778888"
+  },
+
+  {
+    "id": 7,
+    "name": "Cemento Portland 50kg",
+    "price": 12,
+    "category": "Construcción",
+    "image": "assets/cemento.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 8,
+    "name": "Arena para Construcción",
+    "price": 8,
+    "category": "Construcción",
+    "image": "assets/arena.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 9,
+    "name": "Grava Triturada",
+    "price": 10,
+    "category": "Construcción",
+    "image": "assets/grava.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 10,
+    "name": "Bloque de Concreto",
+    "price": 1,
+    "category": "Construcción",
+    "image": "assets/bloque de concreto.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 11,
+    "name": "Varilla de Acero 3/8",
+    "price": 6,
+    "category": "Construcción",
+    "image": "assets/varilla de acero.jpg",
+    "whatsapp": "50377778888"
+  },
+
+  {
+    "id": 12,
+    "name": "Tubo PVC 1 pulgada",
+    "price": 3,
+    "category": "Fontanería",
+    "image": "assets/tuvo pvc.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 13,
+    "name": "Codo PVC 90°",
+    "price": 1,
+    "category": "Fontanería",
+    "image": "assets/codo pvc.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 14,
+    "name": "Llave de paso",
+    "price": 5,
+    "category": "Fontanería",
+    "image": "assets/llave de paso.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 15,
+    "name": "Bomba de agua",
+    "price": 95,
+    "category": "Fontanería",
+    "image": "assets/bomba de agua.jpg",
+    "whatsapp": "50377778888"
+  },
+
+  {
+    "id": 16,
+    "name": "Tablero MDF",
+    "price": 20,
+    "category": "Carpintería",
+    "image": "assets/tablero mdf.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 17,
+    "name": "Clavos 1 pulgada",
+    "price": 2,
+    "category": "Carpintería",
+    "image": "assets/clavos 1 pulgada.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 18,
+    "name": "Tornillos para madera",
+    "price": 3,
+    "category": "Carpintería",
+    "image": "assets/tornillos para madera.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 19,
+    "name": "Barniz para madera",
+    "price": 15,
+    "category": "Carpintería",
+    "image": "assets/barniz para madera.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 20,
+    "name": "Sierra de mano",
+    "price": 18,
+    "category": "Carpintería",
+    "image": "assets/sierra de mano.jpg",
+    "whatsapp": "50377778888"
+  },
+
+  {
+    "id": 21,
+    "name": "Cable eléctrico 12 AWG",
+    "price": 25,
+    "category": "Electricidad",
+    "image": "assets/cable electrico 12 awg.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 22,
+    "name": "Interruptor sencillo",
+    "price": 2,
+    "category": "Electricidad",
+    "image": "assets/interruptor sencillo.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 23,
+    "name": "Tomacorriente doble",
+    "price": 3,
+    "category": "Electricidad",
+    "image": "assets/tomacorriente doble.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 24,
+    "name": "Foco LED 12W",
+    "price": 4,
+    "category": "Electricidad",
+    "image": "assets/foco led.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 25,
+    "name": "Multímetro digital",
+    "price": 18,
+    "category": "Electricidad",
+    "image": "assets/multimetro digital.jpg",
+    "whatsapp": "50377778888"
+  },
+
+  {
+    "id": 26,
+    "name": "Llave inglesa ajustable",
+    "price": 12,
+    "category": "Herramientas",
+    "image": "assets/llave inglesa ajustable.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 27,
+    "name": "Destornillador plano",
+    "price": 4,
+    "category": "Herramientas",
+    "image": "assets/destornillador plano.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 28,
+    "name": "Destornillador Phillips",
+    "price": 4,
+    "category": "Herramientas",
+    "image": "assets/destornillador phillips.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 29,
+    "name": "Alicate universal",
+    "price": 10,
+    "category": "Herramientas",
+    "image": "assets/alicate universal.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 30,
+    "name": "Cinta métrica 5m",
+    "price": 6,
+    "category": "Herramientas",
+    "image": "assets/cinta metrica 5m.jpg",
+    "whatsapp": "50377778888"
+  },
+
+  {
+    "id": 31,
+    "name": "Silicón sellador",
+    "price": 5,
+    "category": "Adhesivos",
+    "image": "assets/silico sellador.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 32,
+    "name": "Pegamento epóxico",
+    "price": 8,
+    "category": "Adhesivos",
+    "image": "assets/pegamento epoxico.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 33,
+    "name": "Pegamento PVC",
+    "price": 4,
+    "category": "Adhesivos",
+    "image": "assets/pegamento pvc.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 34,
+    "name": "Cinta aislante",
+    "price": 2,
+    "category": "Electricidad",
+    "image": "assets/cinta aislante.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 35,
+    "name": "Lija para madera",
+    "price": 1,
+    "category": "Carpintería",
+    "image": "assets/lija para madera.jpg",
+    "whatsapp": "50377778888"
+  },
+
+  {
+    "id": 36,
+    "name": "Pintura blanca 1 galón",
+    "price": 18,
+    "category": "Pintura",
+    "image": "assets/pintura blanca.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 37,
+    "name": "Rodillo para pintura",
+    "price": 7,
+    "category": "Pintura",
+    "image": "assets/rodillo para pintura.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 38,
+    "name": "Brocha 2 pulgadas",
+    "price": 3,
+    "category": "Pintura",
+    "image": "assets/brocha 2 pulgadas.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 39,
+    "name": "Mascarilla de protección",
+    "price": 2,
+    "category": "Seguridad",
+    "image": "assets/mascarilla.jpg",
+    "whatsapp": "50377778888"
+  },
+  {
+    "id": 40,
+    "name": "Guantes de trabajo",
+    "price": 5,
+    "category": "Seguridad",
+    "image": "assets/guantes.jpg",
+    "whatsapp": "50377778888"
+  }
+]

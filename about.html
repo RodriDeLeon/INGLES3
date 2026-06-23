@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title id="page-title" data-i18n="page_title_about">Sobre Nosotros - Ferretería Cristal</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- FUENTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- ESTILO PARA EL SELECTOR DE IDIOMAS -->
+    <style>
+        .lang-selector {
+            background: transparent; border: 1px solid #ccc; color: inherit;
+            padding: 5px; border-radius: 5px; cursor: pointer; margin-left: 15px;
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo" data-i18n="nav_logo">
+                Ferretería Cristal
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú">
+
+            ☰
+
+            </button>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html" data-i18n="nav_home">Inicio</a>
+                </li>
+
+                <li>
+                    <a href="about.html" data-i18n="nav_about">Nosotros</a>
+                </li>
+
+                <li>
+                    <a href="catalog.html" data-i18n="nav_catalog">Catálogo</a>
+                </li>
+
+                <li>
+                    <a href="contact.html" data-i18n="nav_contact">Contacto</a>
+                </li>
+
+            </ul>
+
+            <!-- SELECTOR DE IDIOMAS -->
+    <div class="language-picker">
+        <button id="lang-btn" class="lang-btn">🌐 ES</button>
+        <div class="lang-options" id="lang-options">
+        <button onclick="changeLanguage('es')">Español</button>
+        <button onclick="changeLanguage('en')">English</button>
+    </div>
+</div>
+    </header>
+
+    <!-- ================= PAGE HEADER ================= -->
+
+    <section class="page-header">
+
+        <h1 data-i18n="about_header_title">
+            Nuestra Historia
+        </h1>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about-container">
+
+        <!-- CARD 1 -->
+
+        <div class="about-card reveal">
+
+            <h2 data-i18n="about_card1_title">
+                Quiénes Somos
+            </h2>
+
+
+            <br>
+
+            <p data-i18n="about_card1_desc">
+                Nuestra empresa combina experiencia industrial con soluciones
+                digitales modernas para ofrecer una experiencia eficiente y futurista.
+            </p>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="about-card reveal">
+
+            <h2 data-i18n="about_card2_title">
+                Misión
+            </h2>
+
+            <p data-i18n="about_card2_desc">
+                Brindar productos y materiales de ferretería de alta calidad para
+                satisfacer las necesidades de nuestros clientes. Ofrecer una atención
+                eficiente y un servicio confiable. Garantizar precios competitivos 
+                y disponibilidad de productos. Contribuir al desarrollo de proyectos
+                de construcción y mantenimiento. Trabajar con responsabilidad y compromiso
+                para lograr la satisfacción de nuestros clientes.
+            </p>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="about-card reveal">
+
+            <h2 data-i18n="about_card3_title">
+                Visión
+            </h2>
+
+            <p data-i18n="about_card3_desc">
+               Ser una empresa referente en el área ferretera, destacándonos por nuestros servicios, 
+               variedad de producto y compromiso. Construyendo relaciones duraderas con nuestros clientes 
+               mediante la confianza, la responsabilidad y la mejora continua, brindando soluciones que
+               satisfagan sus necesidades, priorizando el éxito de cada proyecto de quienes nos eligen.
+            </p>
+
+        </div>
+
+    </section>
+
+     <!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- EMPRESA -->
+
+        <div class="footer-section">
+
+            <h2 data-i18n="footer_about_title">
+                Ferretería Cristal
+            </h2>
+
+            <p data-i18n="footer_about_desc">
+
+                Ferretería moderna especializada
+                en herramientas industriales,
+                maquinaria y materiales de construcción.
+
+            </p>
+
+        </div>
+
+        <!-- CONTACTO -->
+
+        <div class="footer-section">
+
+            <h3 data-i18n="footer_contact_title">
+                Contacto
+            </h3>
+
+            <p>
+                📍 Santo Tomás, El Salvador
+            </p>
+
+            <p>
+                📞 +503 7777-8888
+            </p>
+
+            <p>
+                ✉ contacto@ferreteriacristal.com
+            </p>
+
+        </div>
+
+        <!-- HORARIOS -->
+
+        <div class="footer-section">
+
+            <h3 data-i18n="footer_hours_title">
+                Horarios
+            </h3>
+
+            <p data-i18n="footer_hours_weekdays">
+                Lunes - Viernes
+            </p>
+
+            <p>
+                8:00 AM - 6:00 PM
+            </p>
+
+            <p data-i18n="footer_hours_saturday">
+                Sábado
+            </p>
+
+            <p>
+                8:00 AM - 2:00 PM
+            </p>
+
+        </div>
+
+        <!-- REDES -->
+
+        <div class="footer-section">
+
+            <h3 data-i18n="footer_socials_title">
+                Redes Sociales
+            </h3>
+
+            <div class="footer-socials">
+
+                <a href="#">
+                    Facebook
+                </a>
+
+                <a href="#">
+                    Instagram
+                </a>
+
+                <a href="#">
+                    WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="footer-bottom">
+
+        <p data-i18n="footer_bottom">
+
+            © 2026 Ferretería Cristal.
+            Todos los derechos reservados.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ================= WHATSAPP FLOAT ================= -->
+
+<a
+
+    href="https://wa.me/50377778888?text=Hola,%20me%20gustaría%20cotizar%20productos."
+
+    class="whatsapp-float"
+
+    target="_blank"
+    rel="noopener noreferrer">
+
+    💬
+
+</a>
+
+<!-- SCRIPT -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
